@@ -24,7 +24,7 @@
         "@profullstack/watchdog": "^0.3.0",
         "@profullstack/webhooks": "0.2.1",
         "@profullstack/wx93": "workspace:*",
-        "@profullstack/x402-gateway": "^0.18.3",
+        "@profullstack/x402-gateway": "^0.20.0",
         "@resvg/resvg-wasm": "2.6.2",
         "@simplewebauthn/browser": "^14.0.0",
         "@simplewebauthn/server": "^14.0.3",
@@ -143,7 +143,7 @@
 
     "@profullstack/wx93-mcp": ["@profullstack/wx93-mcp@workspace:packages/mcp"],
 
-    "@profullstack/x402-gateway": ["@profullstack/x402-gateway@0.18.3", "", { "dependencies": { "@profullstack/keys": "^0.1.0" } }, "sha512-p0bU1TyKX76IlwRqgLGMlCOGNktVVXAZpXPi2L02lIXm0Lj8IzJmuDe0ddtfXQzPZpKiTIJVvcfUmHqD8fmCMA=="],
+    "@profullstack/x402-gateway": ["@profullstack/x402-gateway@0.20.0", "", { "dependencies": { "@profullstack/keys": "^0.1.0" } }, "sha512-gdOAsrxwBw4REZJHSpFR8HnC5lmuqQJGDPV8SAqZX6CQTi4HY7ztwysGcd9dp70EDYugYcHERC5hIrFtAFi1dA=="],
 
     "@resvg/resvg-wasm": ["@resvg/resvg-wasm@2.6.2", "", {}, "sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw=="],
 
