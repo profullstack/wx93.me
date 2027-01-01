@@ -20,11 +20,11 @@
         "@profullstack/form-guard": "^0.2.2",
         "@profullstack/profile": "0.1.8",
         "@profullstack/redeem-credits": "0.2.0",
-        "@profullstack/throttle": "^0.5.2",
+        "@profullstack/throttle": "^0.5.3",
         "@profullstack/watchdog": "^0.3.0",
         "@profullstack/webhooks": "0.2.1",
         "@profullstack/wx93": "workspace:*",
-        "@profullstack/x402-gateway": "^0.20.0",
+        "@profullstack/x402-gateway": "^0.25.0",
         "@resvg/resvg-wasm": "2.6.2",
         "@simplewebauthn/browser": "^14.0.0",
         "@simplewebauthn/server": "^14.0.3",
@@ -133,7 +133,7 @@
 
     "@profullstack/referrals": ["@profullstack/referrals@0.1.0", "", { "peerDependencies": { "react": ">=18" }, "optionalPeers": ["react"] }, "sha512-u66SdBVpsv3kc0N+NWISPoYD5vjCERyv5wfD07iSkZwQeC2IA+ihX5jNA4e7Xr+Y4AUvxLycG+3b4VaROqzgRg=="],
 
-    "@profullstack/throttle": ["@profullstack/throttle@0.5.2", "", { "dependencies": { "@profullstack/x402-gateway": "^0.6.0 || ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0 || ^0.16.0 || ^0.17.0 || ^0.18.0 || ^0.19.0 || ^0.20.0" } }, "sha512-5sb9j8ue7md8QFatIx9vcyQ7rWfr/1r98szAdckHc+/8cxo81iT942weGqgS8PI/Fph5FA2nS6pbaiNvnkhQ7w=="],
+    "@profullstack/throttle": ["@profullstack/throttle@0.5.3", "", { "dependencies": { "@profullstack/x402-gateway": "^0.6.0 || ^0.7.0 || ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^0.14.0 || ^0.15.0 || ^0.16.0 || ^0.17.0 || ^0.18.0 || ^0.19.0 || ^0.20.0 || ^0.21.0 || ^0.22.0 || ^0.23.0 || ^0.24.0 || ^0.25.0" } }, "sha512-NpgzbQ9PFn5u5ebiduHZ/zon6LpLARaUyL0TsVt0ntfErNtIfqzsZ8VmmuYhDiK8MzNKtPIGVtkXLsbTtiulwQ=="],
 
     "@profullstack/watchdog": ["@profullstack/watchdog@0.3.0", "", { "bin": { "watchdog-autoheal": "bin/watchdog-autoheal.js" } }, "sha512-w+Wc7+2smPzV2LdxwIKWBVX0jMyE8+uokPoC2xbBL2yYSiaz356wrTS81l+rbRLdFFHXusRv9tNHUTEtRDfLCQ=="],
 
@@ -143,7 +143,7 @@
 
     "@profullstack/wx93-mcp": ["@profullstack/wx93-mcp@workspace:packages/mcp"],
 
-    "@profullstack/x402-gateway": ["@profullstack/x402-gateway@0.20.0", "", { "dependencies": { "@profullstack/keys": "^0.1.0" } }, "sha512-gdOAsrxwBw4REZJHSpFR8HnC5lmuqQJGDPV8SAqZX6CQTi4HY7ztwysGcd9dp70EDYugYcHERC5hIrFtAFi1dA=="],
+    "@profullstack/x402-gateway": ["@profullstack/x402-gateway@0.25.0", "", { "dependencies": { "@profullstack/keys": "^0.1.0" } }, "sha512-xgHkJwy3fm1troFXgJJF0iPNksXtdH1JXsIJbmWAeArsdR4Zdy9SpUXD9ee3uGM1PJCXZl2Y5jxXgJpvcg+w+Q=="],
 
     "@resvg/resvg-wasm": ["@resvg/resvg-wasm@2.6.2", "", {}, "sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw=="],
 
